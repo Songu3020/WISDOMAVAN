@@ -20,7 +20,7 @@ export default function Navbar() {
 
         {/* Logo */}
         <Link to="/" className="text-xl font-bold text-ink-900">
-          Wisdom<span className="text-brand-blue">.</span>
+          Wisdom Anthony Avanhen<span className="text-brand-blue">.</span>
         </Link>
 
         {/* Desktop Navigation */}
